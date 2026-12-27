@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and stay productive!</p>
+      </header>
+
+      <section class="form-section">
+        <h2>Add a New Task</h2>
+
+        <form>
+          <input type="text" placeholder="Enter task title" required />
+          <input type="date" required />
+
+          <select>
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+          </select>
+
+          <button type="button">Add Task</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>My Tasks</h2>
+
+        <div class="filters">
+          <button>All</button>
+          <button>Active</button>
+          <button>Completed</button>
+        </div>
+
+        <ul class="task-list">
+          <li class="task">
+            <input type="checkbox" />
+            <span>Complete assignment</span>
+            <span class="priority-high">High</span>
+            <span>28 Dec 2026</span>
+            <div>
+              <button>Edit</button>
+              <button class="delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task">
+            <input type="checkbox" />
+            <span>Study HTML</span>
+            <span class="priority-medium">Medium</span>
+            <span>29 Dec 2026</span>
+            <div>
+              <button>Edit</button>
+              <button class="delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task">
+            <input type="checkbox" />
+            <span>Read course notes</span>
+            <span class="priority-low">Low</span>
+            <span>30 Dec 2026</span>
+            <div>
+              <button>Edit</button>
+              <button class="delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task completed-task">
+            <input type="checkbox" checked />
+            <span class="completed">Check university LMS</span>
+            <span class="priority-medium">Medium</span>
+            <span>26 Dec 2026</span>
+            <div>
+              <button>Edit</button>
+              <button class="delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task">
+            <input type="checkbox" />
+            <span>Prepare for quiz</span>
+            <span class="priority-high">High</span>
+            <span>31 Dec 2026</span>
+            <div>
+              <button>Edit</button>
+              <button class="delete">Delete</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </body>
+</html>
