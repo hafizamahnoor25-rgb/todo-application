@@ -131,3 +131,47 @@ button:hover {
 .delete:hover {
   background-color: #991b1b;
 }
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  input,
+  select,
+  form button {
+    flex: none;
+    width: 100%;
+  }
+
+  .task {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task input[type="checkbox"] {
+    flex: none;
+    width: 18px;
+  }
+
+  .task div {
+    margin-left: 0;
+  }
+
+  .task button {
+    margin-top: 5px;
+  }
+
+  .filters button {
+    margin-bottom: 8px;
+  }
+}
